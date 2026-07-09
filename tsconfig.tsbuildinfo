@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/darkmodetoggle.tsx","./src/components/header.tsx","./src/context/themecontext.tsx"],"version":"5.9.3"}
